@@ -1,0 +1,32 @@
+main #box_txt {
+    display: flex;
+    width: 400px;
+    height: 200px;
+    justify-self: center;
+    align-items: start;
+}
+#quest {
+    width: 50%;
+    list-style-type: circle;
+}
+#boite_txt b {
+    color: rgb(0, 51, 109);
+    text-decoration: underline;
+}
+#rep {
+    width: 50%;
+    list-style-type: none;
+}
+#raiseau a {
+    text-decoration: none;
+    font-weight: bold;
+}
+#raiseau ul {
+    padding-left: 0%;
+    justify-self: center;
+    list-style-type: circle;
+}
+footer {
+    position: absolute;
+    bottom: 0;
+}
