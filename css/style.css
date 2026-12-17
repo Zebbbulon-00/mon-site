@@ -6,7 +6,23 @@ body {
     margin: 0% 0% 0% 0%;
     font-family: Arial, Helvetica, sans-serif;
 }
+nav {
+    display: flex;
+    width: 100%;
+}
+#mode-n_j {
+    cursor: pointer;
+    margin-top: 10px;
+    text-align: center;
+    background-color: rgb(0, 36, 77);
+    padding: 15px 15px;
+    border-radius: 50%;
+    margin-left: 20px;
+    position: left;
+    font-size: 200%;
+}
 nav ul {
+    width: 100%;
     border-bottom: 2px black solid;
     padding: 0%;
     font-size: larger;
@@ -14,16 +30,21 @@ nav ul {
     list-style-type: none;
     display: flex;
     margin-top: 40px;
+    justify-content: center;
     justify-self: center;
     font-size: smaller;
 }
 nav li a {
     padding-inline: 15px;
     font-size: 150%;
-    color: black;
     text-decoration: none;
 }
+#inactif {
+    text-decoration: none;
+    color: black;
+}
 #actif {
+    font-weight: bold;
     text-decoration: overline;
     color: orange;
 }
@@ -81,7 +102,7 @@ footer p {
     position: absolute;
 
 }
-a{
+a:not(nav a){
     color: orange
 }
 a:not(nav a):hover {
