@@ -13,8 +13,6 @@ mode_nj.addEventListener("click", function() {
     body.style.backgroundColor = "black";
     body.style.color = "white";
     btn_nav_inactif.style.color = "white";
-    footer_degrader.style.background = "linear-gradient(to bottom, black, rgb(0, 36, 77)";
-
     actif_nj = 1;
     } else {
     mode_nj.textContent = "🌙";
@@ -22,8 +20,7 @@ mode_nj.addEventListener("click", function() {
     body.style.backgroundColor = "white";
     body.style.color = "black";
     btn_nav_inactif.style.color = "black";
-    footer_degrader.style.background = "linear-gradient(to bottom, white, rgb(0, 36, 77))";
-
+    
     actif_nj = 0;
 }
 });
