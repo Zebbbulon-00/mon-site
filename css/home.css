@@ -1,9 +1,9 @@
-main #box_txt {
-    display: flex;
+#box_txt {
     width: 400px;
-    height: 200px;
+    display: flex;
     justify-self: center;
     align-items: start;
+    margin-bottom: 100px;
 }
 #quest {
     width: 50%;
