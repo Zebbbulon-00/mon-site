@@ -26,7 +26,22 @@
     justify-self: center;
     list-style-type: circle;
 }
-footer {
-    position: absolute;
-    bottom: 0;
+h2 {
+    font-family: PLayfairiDisplay;
+    /* color: white;
+    background-color: rgb(0, 36, 77); */
+    font-style: italic;
+    font-size: 200%;
+    padding-block: 15px;
+    justify-self: center;
+    text-align: center;
+    width: 100%;
+}
+#loisir ul {
+    list-style-type: circle;
+    width: 100px;
+    justify-self: center;
+    align-items: start;
+    text-align: center;
+    padding-left: 0px;
 }
